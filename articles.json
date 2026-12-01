@@ -544,6 +544,34 @@
       "category": "AI Engineering",
       "date": "2026-11-19",
       "description": "How a model is actually trained (pretraining, fine-tuning, RLHF)"
+    },
+    {
+      "title": "Same Prompt, Different Answer: Sampling and Decoding Explained",
+      "url": "https://x.com/Harry_The_Nerd/status/2124136529924940222",
+      "category": "AI Engineering",
+      "date": "2026-11-21",
+      "description": "Why you often get two different answers while asking an LLM the exact same question twice?"
+    },
+    {
+      "title": "Kubernetes, Explained Simply: The Complete Guide",
+      "url": "https://x.com/Harry_The_Nerd/status/2124861093533348235",
+      "category": "DevOps",
+      "date": "2026-11-23",
+      "description": "A Complete Beginner's Glossary for Kubernetes"
+    },
+    {
+      "title": "Prompts Are Code: Prompt Engineering as Real Engineering",
+      "url": "https://x.com/Harry_The_Nerd/status/2125956487717785781",
+      "category": "AI Engineering",
+      "date": "2026-11-26",
+      "description": "Everything about prompt engineering"
+    },
+    {
+      "title": "Design A Web Crawler",
+      "url": "https://x.com/Harry_The_Nerd/status/2127014739570241572",
+      "category": "HLD",
+      "date": "2026-11-29",
+      "description": "High-level design walkthrough for a web crawler"
     }
   ]
 }

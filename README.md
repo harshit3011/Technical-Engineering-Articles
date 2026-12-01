@@ -7,15 +7,15 @@ Each entry links straight to the original thread.
 
 ## Contents
 
-- [HLD](#hld) (31)
+- [HLD](#hld) (32)
 - [LLD](#lld) (5)
 - [Backend Engineering](#backend-engineering) (9)
 - [Engineering Articles](#engineering-articles) (10)
 - [Distributed Systems](#distributed-systems) (8)
-- [DevOps](#devops) (1)
+- [DevOps](#devops) (2)
 - [Microservices](#microservices) (6)
 - [Machine Learning](#machine-learning) (1)
-- [AI Engineering](#ai-engineering) (5)
+- [AI Engineering](#ai-engineering) (7)
 
 ## HLD
 
@@ -52,6 +52,7 @@ Each entry links straight to the original thread.
 | [Design A Distributed Message Queue](https://x.com/Harry_The_Nerd/status/2106418481130516785) | System design for a distributed message queue and streaming service like Kafka | 2026-10-04 |
 | [Design A Metrics Monitoring and Alerting System](https://x.com/Harry_The_Nerd/status/2108858835440119870) | System design for a scalable metrics monitoring and alerting System | 2026-10-10 |
 | [Design Discord](https://x.com/Harry_The_Nerd/status/2114362276316942758) | System design for a discord-like platform | 2026-10-25 |
+| [Design A Web Crawler](https://x.com/Harry_The_Nerd/status/2127014739570241572) | High-level design walkthrough for a web crawler | 2026-11-29 |
 
 ## LLD
 
@@ -110,6 +111,7 @@ Each entry links straight to the original thread.
 | Article | Description | Date |
 |---|---|---|
 | [DevOps Bootcamp #1 - Docker](https://x.com/Harry_The_Nerd/status/2118679007353098500) | Understanding what Docker is, how it works inside, and how to use it for real projects | 2026-11-06 |
+| [Kubernetes, Explained Simply: The Complete Guide](https://x.com/Harry_The_Nerd/status/2124861093533348235) | A Complete Beginner's Glossary for Kubernetes | 2026-11-23 |
 
 ## Microservices
 
@@ -137,6 +139,8 @@ Each entry links straight to the original thread.
 | [Tokens And Context Windows](https://x.com/Harry_The_Nerd/status/2120863048605073800) | What tokens are, how BPE builds them, why context windows fill up, and how tokens drive your bill | 2026-11-12 |
 | [Transformers, Minus the Math](https://x.com/Harry_The_Nerd/status/2122281173938286896) | Why transformers won, and where they still struggle | 2026-11-16 |
 | [Training vs Inference: How LLMs Are Made, and How They’re Served](https://x.com/Harry_The_Nerd/status/2123372893375692812) | How a model is actually trained (pretraining, fine-tuning, RLHF) | 2026-11-19 |
+| [Same Prompt, Different Answer: Sampling and Decoding Explained](https://x.com/Harry_The_Nerd/status/2124136529924940222) | Why you often get two different answers while asking an LLM the exact same question twice? | 2026-11-21 |
+| [Prompts Are Code: Prompt Engineering as Real Engineering](https://x.com/Harry_The_Nerd/status/2125956487717785781) | Everything about prompt engineering | 2026-11-26 |
 
 
 ---
