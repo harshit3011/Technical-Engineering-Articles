@@ -572,6 +572,20 @@
       "category": "HLD",
       "date": "2026-11-29",
       "description": "High-level design walkthrough for a web crawler"
-    }
+    },
+    {
+      "title": "CI/CD, Explained Simply: The Complete Guide",
+      "url": "https://x.com/Harry_The_Nerd/status/2128099670128033980",
+      "category": "DevOps",
+      "date": "2026-12-02",
+      "description": "The automated path your code takes from a git push to running in production"
+    },
+    {
+      "title": "Terraform, Explained Simply",
+      "url": "https://x.com/Harry_The_Nerd/status/2128758664320426417",
+      "category": "DevOps",
+      "date": "2026-12-04",
+      "description": "The complete guide to Infrastructure as Code"
+    } 
   ]
 }

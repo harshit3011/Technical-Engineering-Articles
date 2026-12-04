@@ -12,7 +12,7 @@ Each entry links straight to the original thread.
 - [Backend Engineering](#backend-engineering) (9)
 - [Engineering Articles](#engineering-articles) (10)
 - [Distributed Systems](#distributed-systems) (8)
-- [DevOps](#devops) (2)
+- [DevOps](#devops) (4)
 - [Microservices](#microservices) (6)
 - [Machine Learning](#machine-learning) (1)
 - [AI Engineering](#ai-engineering) (7)
@@ -112,6 +112,8 @@ Each entry links straight to the original thread.
 |---|---|---|
 | [DevOps Bootcamp #1 - Docker](https://x.com/Harry_The_Nerd/status/2118679007353098500) | Understanding what Docker is, how it works inside, and how to use it for real projects | 2026-11-06 |
 | [Kubernetes, Explained Simply: The Complete Guide](https://x.com/Harry_The_Nerd/status/2124861093533348235) | A Complete Beginner's Glossary for Kubernetes | 2026-11-23 |
+| [CI/CD, Explained Simply: The Complete Guide](https://x.com/Harry_The_Nerd/status/2128099670128033980) | The automated path your code takes from a git push to running in production | 2026-12-02 |
+| [Terraform, Explained Simply](https://x.com/Harry_The_Nerd/status/2128758664320426417) | The complete guide to Infrastructure as Code | 2026-12-04 |
 
 ## Microservices
 
