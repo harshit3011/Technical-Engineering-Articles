@@ -12,7 +12,7 @@ Each entry links straight to the original thread.
 - [Backend Engineering](#backend-engineering) (9)
 - [Engineering Articles](#engineering-articles) (10)
 - [Distributed Systems](#distributed-systems) (8)
-- [DevOps](#devops) (4)
+- [DevOps](#devops) (7)
 - [Microservices](#microservices) (6)
 - [Machine Learning](#machine-learning) (1)
 - [AI Engineering](#ai-engineering) (7)
@@ -114,6 +114,9 @@ Each entry links straight to the original thread.
 | [Kubernetes, Explained Simply: The Complete Guide](https://x.com/Harry_The_Nerd/status/2124861093533348235) | A Complete Beginner's Glossary for Kubernetes | 2026-11-23 |
 | [CI/CD, Explained Simply: The Complete Guide](https://x.com/Harry_The_Nerd/status/2128099670128033980) | The automated path your code takes from a git push to running in production | 2026-12-02 |
 | [Terraform, Explained Simply](https://x.com/Harry_The_Nerd/status/2128758664320426417) | The complete guide to Infrastructure as Code | 2026-12-04 |
+| [Ansible, Explained Simply](https://x.com/Harry_The_Nerd/status/2131351734211813747) | The complete guide to configuration management | 2026-12-11 |
+| [Monitoring and Observability, Explained Simply: The Complete Guide](https://x.com/Harry_The_Nerd/status/2132751348009713800) | The difference between monitoring and observability, and the three pillars: metrics, logs and traces | 2026-12-15 |
+| [GitOps with Argo CD, Explained Simply: The Complete Guide](https://x.com/Harry_The_Nerd/status/2133923147577770140) | The difference between monitoring and observability, and the three pillars: metrics, logs and traces | 2026-12-18 |
 
 ## Microservices
 

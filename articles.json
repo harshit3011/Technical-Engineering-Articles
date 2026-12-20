@@ -586,6 +586,27 @@
       "category": "DevOps",
       "date": "2026-12-04",
       "description": "The complete guide to Infrastructure as Code"
-    } 
+    },
+    {
+      "title": "Ansible, Explained Simply",
+      "url": "https://x.com/Harry_The_Nerd/status/2131351734211813747",
+      "category": "DevOps",
+      "date": "2026-12-11",
+      "description": "The complete guide to configuration management"
+    },
+    {
+      "title": "Monitoring and Observability, Explained Simply: The Complete Guide",
+      "url": "https://x.com/Harry_The_Nerd/status/2132751348009713800",
+      "category": "DevOps",
+      "date": "2026-12-15",
+      "description": "The difference between monitoring and observability, and the three pillars: metrics, logs and traces"
+    },
+    {
+      "title": "GitOps with Argo CD, Explained Simply: The Complete Guide",
+      "url": "https://x.com/Harry_The_Nerd/status/2133923147577770140",
+      "category": "DevOps",
+      "date": "2026-12-18",
+      "description": "The difference between monitoring and observability, and the three pillars: metrics, logs and traces"
+    }
   ]
 }
