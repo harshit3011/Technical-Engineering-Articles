@@ -607,6 +607,20 @@
       "category": "DevOps",
       "date": "2026-12-18",
       "description": "The difference between monitoring and observability, and the three pillars: metrics, logs and traces"
+    },
+    {
+      "title": "Cloud Fundamentals for DevOps, Explained Simply",
+      "url": "https://x.com/Harry_The_Nerd/status/2134947534556504281",
+      "category": "DevOps",
+      "date": "2026-12-21",
+      "description": "The Complete AWS Guide"
+    },
+    {
+      "title": "DevSecOps, Explained Simply",
+      "url": "https://x.com/Harry_The_Nerd/status/2135448913201283075",
+      "category": "DevOps",
+      "date": "2026-12-22",
+      "description": "Threat modeling, secrets, scanning, supply chain, policy as code"
     }
   ]
 }

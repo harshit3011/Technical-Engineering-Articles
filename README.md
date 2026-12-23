@@ -12,7 +12,7 @@ Each entry links straight to the original thread.
 - [Backend Engineering](#backend-engineering) (9)
 - [Engineering Articles](#engineering-articles) (10)
 - [Distributed Systems](#distributed-systems) (8)
-- [DevOps](#devops) (7)
+- [DevOps](#devops) (9)
 - [Microservices](#microservices) (6)
 - [Machine Learning](#machine-learning) (1)
 - [AI Engineering](#ai-engineering) (7)
@@ -117,6 +117,8 @@ Each entry links straight to the original thread.
 | [Ansible, Explained Simply](https://x.com/Harry_The_Nerd/status/2131351734211813747) | The complete guide to configuration management | 2026-12-11 |
 | [Monitoring and Observability, Explained Simply: The Complete Guide](https://x.com/Harry_The_Nerd/status/2132751348009713800) | The difference between monitoring and observability, and the three pillars: metrics, logs and traces | 2026-12-15 |
 | [GitOps with Argo CD, Explained Simply: The Complete Guide](https://x.com/Harry_The_Nerd/status/2133923147577770140) | The difference between monitoring and observability, and the three pillars: metrics, logs and traces | 2026-12-18 |
+| [Cloud Fundamentals for DevOps, Explained Simply](https://x.com/Harry_The_Nerd/status/2134947534556504281) | The Complete AWS Guide | 2026-12-21 |
+| [DevSecOps, Explained Simply](https://x.com/Harry_The_Nerd/status/2135448913201283075) | Threat modeling, secrets, scanning, supply chain, policy as code | 2026-12-22 |
 
 ## Microservices
 
